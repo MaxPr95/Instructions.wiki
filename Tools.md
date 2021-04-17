@@ -10,3 +10,4 @@
 | Tableau  | Datenanalyse | [Link](https://www.tableau.com/) | - | Programm |
 | Microsoft PowerBI  | Datenanalyse | [Link](https://powerbi.microsoft.com/) | - | Programm |
 | WiFi Kit 32: ESP32 | Microprocessor | [Link](https://heltec.org/project/wifi-kit-32/) | - | Hardware |
+| Node-Red  | Event-driven applications | [Link](https://nodered.org/) | - | Raspberry Pi oder Cloud |
