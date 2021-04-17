@@ -1,1 +1,1 @@
-(c) Max Priester
+Max Priester
