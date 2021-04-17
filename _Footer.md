@@ -1,1 +1,1 @@
-Footer Inhalt
+(c) Max Priester
