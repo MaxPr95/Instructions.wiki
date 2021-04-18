@@ -32,3 +32,5 @@
 | Google Web Designer | Animation | [Link](https://webdesigner.withgoogle.com/) | - | HTML |
 | VNC Viewer | Remote Access | [Link](https://www.realvnc.com/en/) | - | Cloud und lokal |
 | ZapWorks | AR | [Link](https://zap.works/) | - | Programm |
+| PuTTY | SSH | [Link](https://www.ssh.com/academy/ssh/putty/mac) | - | Programm |
+| Cyberduck | SSH | [Link](https://cyberduck.io/) | - | Programm |
