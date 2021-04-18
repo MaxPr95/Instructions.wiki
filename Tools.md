@@ -23,3 +23,7 @@
 | Animate.css | Animationen | [Link](https://animate.style/) | - | HTML |
 | jQuery | HTML | [Link](https://jquery.com/) | - | JavaScript |
 | Slick | HTML | [Link](https://kenwheeler.github.io/slick/) | - | JavaScript |
+| Adobe XD | Layout | [Link](https://www.adobe.com/de/products/xd.html) | - | Program |
+| Sketch | Layout | [Link](https://www.sketch.com/) | - | Program |
+| inVision Studio | Layout | [Link](https://www.invisionapp.com/studio) | - | Alle Plattformen |
+| Webflow | Layout | [Link](https://webflow.com/ | - | Web |
