@@ -19,3 +19,7 @@
 | MySQLWorkbench | MySQL Datenbankzugriff | [Link](https://www.mysql.com/products/workbench/) | - | Programm |
 | MQTT.fx | MQTT | [Link](https://mqttfx.jensd.de/) | - | Programm |
 | Raspberry Pi Imager | Raspberry Pi | [Link](https://www.raspberrypi.org/software/) | - | Programm |
+| bxSlider | Slider | [Link](https://bxslider.com/) | - | HTML |
+| Animate.css | Animationen | [Link](https://animate.style/) | - | HTML |
+| jQuery | HTML | [Link](https://jquery.com/) | - | JavaScript |
+| Slick | HTML | [Link](https://kenwheeler.github.io/slick/) | - | JavaScript |
