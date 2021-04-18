@@ -26,4 +26,4 @@
 | Adobe XD | Layout | [Link](https://www.adobe.com/de/products/xd.html) | - | Program |
 | Sketch | Layout | [Link](https://www.sketch.com/) | - | Program |
 | inVision Studio | Layout | [Link](https://www.invisionapp.com/studio) | - | Alle Plattformen |
-| Webflow | Layout | [Link](https://webflow.com/ | - | Web |
+| Webflow | Layout | [Link](https://webflow.com/) | - | Web |
