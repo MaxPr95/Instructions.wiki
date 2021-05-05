@@ -39,3 +39,8 @@
 * https://jamboard.google.com/
 * https://www.phpmyadmin.net/
 * https://jupyter.org/
+* https://rapidminer.com/
+* https://monday.com/
+* https://www.agantty.com/
+* https://trello.com/
+* https://asana.com/
