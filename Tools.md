@@ -47,3 +47,4 @@
 * https://www.influxdata.com/
 * https://toggl.com/
 * https://www.limesurvey.org/
+* https://slack.com/
