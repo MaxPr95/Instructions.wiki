@@ -35,5 +35,7 @@
 | PuTTY | SSH | [Link](https://www.ssh.com/academy/ssh/putty/mac) | - | Programm |
 | Cyberduck | SSH | [Link](https://cyberduck.io/) | - | Programm |
 
-https://codesandbox.io/
-https://jamboard.google.com/
+* https://codesandbox.io/
+* https://jamboard.google.com/
+* https://www.phpmyadmin.net/
+* https://jupyter.org/
